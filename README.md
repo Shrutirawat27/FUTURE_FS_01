@@ -20,7 +20,7 @@ to showcase my skills, projects, and achievements.
 ## 🌐 Live Demo
 https://shruti-rawat.vercel.app/
 
-## 📸 Screenshots
+## 📸 Screenshot
 ![Web Page Screenshot](src/assets/Portfolio.png)
 
 ## 🚀 Learning Outcome
